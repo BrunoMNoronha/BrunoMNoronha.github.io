@@ -3,12 +3,20 @@
   "profile": {
     "name": "Bruno Menezes",
     "photo": null,
-    "links": [],
+    "links": [
+      {
+        "id": "link-linkedin",
+        "order": 1,
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/brunomnoronha",
+        "status": "published"
+      }
+    ],
     "translations": {
       "pt-BR": {
-        "headline": "Desenvolvimento de software com clareza e propósito.",
+        "headline": "Desenvolvedor Sênior OutSystems.",
         "location": "Brasília, Brasil",
-        "bio": "Perfil profissional em revisão. Experiências, formação, certificações e canais de contato só serão publicados depois de confirmados.",
+        "bio": "Desenvolvedor com experiência desde 2014, especializado em OutSystems (Reactive e Traditional Web) para aplicações web e mobile. Atuação forte em integrações com sistemas legados, migração de dados complexos e APIs REST, com experiência complementar em Java (Spring Boot), Angular e SQL, além de liderança técnica e mentoria em equipes ágeis.",
         "photoAlt": "",
         "status": "published"
       },
@@ -24,123 +32,772 @@
   "resume": {
     "migrationNotes": [
       "Dados importados do site legado em 2026-09-02. Todos permanecem como rascunho até validação do proprietário.",
-      "A terceira certificação do HTML legado estava truncada e não foi importada."
+      "A terceira certificação do HTML legado estava truncada e não foi importada.",
+      "2026-12-14: versão em português publicada a partir do currículo final revisado e aprovado pelo proprietário. Versões em inglês continuam como rascunho."
     ],
     "experiences": [
       {
-        "id": "experience-certsys-2024",
+        "id": "experience-tcs-2024",
         "order": 1,
-        "startDate": "2024-03",
-        "endDate": null,
+        "startDate": "2024-11",
+        "endDate": "2026-05",
         "translations": {
-          "pt-BR": { "title": "Analista de Desenvolvimento de Sistemas", "organization": "Certsys", "summary": "Desenvolvimento de aplicações web.", "highlights": ["OutSystems Traditional Web Apps e Reactive Web Apps", "BDDFramework", "AI Mentor Studio", "HTML, CSS e JavaScript", "Java", "Oracle SQL", "Elasticsearch"], "status": "draft" },
-          "en": { "title": "", "organization": "Certsys", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Desenvolvedor Sênior OutSystems",
+            "organization": "Tata Consultancy Services",
+            "summary": "Desenvolvimento e evolução de aplicações web e mobile em OutSystems, com foco em Reactive Web, OutSystems UI e componentes reutilizáveis.",
+            "highlights": [
+              "Integrações, CSS, JavaScript e otimização de performance.",
+              "Análise de requisitos, correção de bugs, sustentação e melhorias de UX/UI, aplicando boas práticas de desenvolvimento."
+            ],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "Tata Consultancy Services",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "experience-certsys-2024",
+        "order": 2,
+        "startDate": "2024-03",
+        "endDate": "2024-11",
+        "translations": {
+          "pt-BR": {
+            "title": "Desenvolvedor Sênior OutSystems",
+            "organization": "Certsys",
+            "summary": "Desenvolvimento de aplicações web em OutSystems Reactive Web (BDD Framework).",
+            "highlights": [
+              "Integração de sistemas legados e migração de dados complexos, incluindo Oracle, SQL Server e APIs REST.",
+              "Redução do tempo de migração de dados com paginação server-side em timers.",
+              "Otimização de consultas e buscas com ElasticSearch/OpenSearch, com lógica de priorização de termos."
+            ],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "Certsys",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       },
       {
         "id": "experience-phl-ti-2021",
-        "order": 2,
+        "order": 3,
         "startDate": "2021-08",
         "endDate": "2024-02",
         "translations": {
-          "pt-BR": { "title": "Programador de Sistemas de Informação", "organization": "PHL TI", "summary": "Desenvolvimento de aplicações web.", "highlights": ["OutSystems Traditional Web Apps e Reactive Web Apps", "HTML, CSS e JavaScript", "Java e Spring Boot", "Angular e PrimeNG", "Microsoft SQL Server, Oracle SQL e MySQL", "Git, Docker e Jaspersoft Studio", "WordPress", "APIs do Senado Federal, Câmara dos Deputados e Getnet"], "status": "draft" },
-          "en": { "title": "", "organization": "PHL TI", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Desenvolvedor OutSystems",
+            "organization": "PHL TI",
+            "summary": "Aplicações OutSystems Traditional e Reactive Web, com HTML, CSS e JavaScript; também Java (Spring Boot) e Angular (PrimeNG).",
+            "highlights": [
+              "Liderança técnica em equipes ágeis, definição de arquiteturas e mentoria de desenvolvedores.",
+              "Integrações com APIs públicas e de parceiros (Senado Federal e Câmara dos Deputados — Dados Abertos, GetNet Marketplace).",
+              "Práticas avançadas de UI/UX, com melhoria da experiência do usuário e redução de custos operacionais.",
+              "Ferramentas: Git, Docker, Jaspersoft Studio, WordPress."
+            ],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "PHL TI",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       },
       {
         "id": "experience-up-solution-2020",
-        "order": 3,
+        "order": 4,
         "startDate": "2020-06",
         "endDate": "2021-07",
         "translations": {
-          "pt-BR": { "title": "Técnico em Manutenção de Equipamentos de Informática", "organization": "UP Solution", "summary": "Instalação, configuração, manutenção e gerenciamento de ativos de rede.", "highlights": ["Roteadores domésticos", "pfSense", "MikroTik"], "status": "draft" },
-          "en": { "title": "", "organization": "UP Solution", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Técnico de Sistemas de Informação",
+            "organization": "UP Solution",
+            "summary": "Redes, pfSense e MikroTik.",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "UP Solution",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       },
       {
         "id": "experience-lightbase-2014",
-        "order": 4,
+        "order": 5,
         "startDate": "2014-03",
         "endDate": "2015-06",
         "translations": {
-          "pt-BR": { "title": "Técnico de Comunicação de Dados", "organization": "LightBase Consultoria em Software Público", "summary": "Desenvolvimento e sustentação do Software Público CACIC.", "highlights": ["CentOS e Debian", "PHP 5 com Symfony", "PostgreSQL 9.3", "Apache 2", "MySQL"], "status": "draft" },
-          "en": { "title": "", "organization": "LightBase Consultoria em Software Público", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Técnico de Informação de Dados",
+            "organization": "LightBase",
+            "summary": "Desenvolvimento e sustentação do Software Público CACIC (PHP/Symfony, PostgreSQL, MySQL), para órgãos federais.",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "LightBase",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       },
       {
         "id": "experience-central-it-2011",
-        "order": 5,
+        "order": 6,
         "startDate": "2011-11",
         "endDate": "2011-12",
         "translations": {
-          "pt-BR": { "title": "Analista de Desenvolvimento de Sistemas", "organization": "Central IT — Governança Corporativa", "summary": "Migração e integração de sistemas, controle de acesso, instalação e versionamento.", "highlights": ["Sistemas internos do IBAMA em PHP e FormDin", "Portal do IBAMA com Joomla e WordPress", "Testes automatizados com Selenium"], "status": "draft" },
-          "en": { "title": "", "organization": "Central IT", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Analista de Desenvolvimento de Sistemas",
+            "organization": "Central IT — Governança Corporativa",
+            "summary": "Migração e integração de sistemas, controle de acesso, instalação e versionamento.",
+            "highlights": [
+              "Sistemas internos do IBAMA em PHP e FormDin",
+              "Portal do IBAMA com Joomla e WordPress",
+              "Testes automatizados com Selenium"
+            ],
+            "status": "draft"
+          },
+          "en": {
+            "title": "",
+            "organization": "Central IT",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       },
       {
         "id": "experience-capgemini-2010",
-        "order": 6,
+        "order": 7,
         "startDate": "2010-05",
         "endDate": "2011-10",
         "translations": {
-          "pt-BR": { "title": "Programador de Internet", "organization": "Capgemini", "summary": "Migração e integração de sistemas, controle de acesso, instalação e versionamento.", "highlights": ["Sistemas internos do IBAMA em PHP e FormDin", "Portal do IBAMA com Joomla e WordPress", "Testes automatizados com Selenium"], "status": "draft" },
-          "en": { "title": "", "organization": "Capgemini", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Programador de Internet",
+            "organization": "Capgemini",
+            "summary": "Sistemas internos e portal do IBAMA (PHP, Joomla, WordPress, testes com Selenium).",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "Capgemini",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       },
       {
         "id": "experience-unb-2008",
-        "order": 7,
+        "order": 8,
         "startDate": "2008-02",
         "endDate": "2010-01",
         "translations": {
-          "pt-BR": { "title": "Trainee", "organization": "Universidade de Brasília", "summary": "Serviço de Apoio Técnico — SAT.", "highlights": [], "status": "draft" },
-          "en": { "title": "", "organization": "University of Brasília", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Trainee de suporte técnico",
+            "organization": "Universidade de Brasília",
+            "summary": "",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "Universidade de Brasília",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       }
     ],
     "education": [
       {
-        "id": "education-estacio-2022",
+        "id": "education-estacio-pos-2024",
         "order": 1,
+        "startDate": "2024",
+        "endDate": "2025",
+        "translations": {
+          "pt-BR": {
+            "title": "Pós-graduação em Desenvolvimento Full Stack",
+            "organization": "Estácio",
+            "summary": "",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "Estácio",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "education-estacio-2022",
+        "order": 2,
         "startDate": "2020",
         "endDate": "2022-06",
         "translations": {
-          "pt-BR": { "title": "Análise e Desenvolvimento de Sistemas", "organization": "Estácio", "summary": "Graduação.", "highlights": [], "status": "draft" },
-          "en": { "title": "", "organization": "Estácio", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Graduação em Análise e Desenvolvimento de Sistemas",
+            "organization": "Estácio",
+            "summary": "",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "Estácio",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       }
     ],
     "skills": [
-      { "id": "skill-legacy-1", "order": 1, "category": "Legado", "translations": { "pt-BR": { "name": "OutSystems", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-2", "order": 2, "category": "Legado", "translations": { "pt-BR": { "name": "Administração de redes", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-3", "order": 3, "category": "Legado", "translations": { "pt-BR": { "name": "Comunicação", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-4", "order": 4, "category": "Legado", "translations": { "pt-BR": { "name": "HTML", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-5", "order": 5, "category": "Legado", "translations": { "pt-BR": { "name": "CSS", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-6", "order": 6, "category": "Legado", "translations": { "pt-BR": { "name": "JavaScript", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-7", "order": 7, "category": "Legado", "translations": { "pt-BR": { "name": "Java", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-8", "order": 8, "category": "Legado", "translations": { "pt-BR": { "name": "Spring Boot", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-9", "order": 9, "category": "Legado", "translations": { "pt-BR": { "name": "React", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-10", "order": 10, "category": "Legado", "translations": { "pt-BR": { "name": "Node.js", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-11", "order": 11, "category": "Legado", "translations": { "pt-BR": { "name": "Git", "status": "draft" }, "en": { "name": "", "status": "draft" } } },
-      { "id": "skill-legacy-12", "order": 12, "category": "Legado", "translations": { "pt-BR": { "name": "SQL", "status": "draft" }, "en": { "name": "", "status": "draft" } } }
+      {
+        "id": "skill-legacy-1",
+        "order": 1,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "OutSystems",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-2",
+        "order": 2,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "Administração de redes",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-3",
+        "order": 3,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "Comunicação",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-4",
+        "order": 4,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "HTML",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-5",
+        "order": 5,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "CSS",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-6",
+        "order": 6,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "JavaScript",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-7",
+        "order": 7,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "Java",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-8",
+        "order": 8,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "Spring Boot",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-9",
+        "order": 9,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "React",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-10",
+        "order": 10,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "Node.js",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-11",
+        "order": 11,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "Git",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-legacy-12",
+        "order": 12,
+        "category": "Legado",
+        "translations": {
+          "pt-BR": {
+            "name": "SQL",
+            "status": "draft"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-1",
+        "order": 13,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "OutSystems",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-2",
+        "order": 14,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "Reactive Web Apps",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-3",
+        "order": 15,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "OutSystems UI",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-4",
+        "order": 16,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "APIs REST",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-5",
+        "order": 17,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "Integração de sistemas legados",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-6",
+        "order": 18,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "Migração de dados",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-7",
+        "order": 19,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "SQL",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-8",
+        "order": 20,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "Java (Spring Boot)",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-9",
+        "order": 21,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "Angular",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-10",
+        "order": 22,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "JavaScript",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-11",
+        "order": 23,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "CSS",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-12",
+        "order": 24,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "ElasticSearch/OpenSearch",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "skill-core-13",
+        "order": 25,
+        "category": "Principais competências",
+        "translations": {
+          "pt-BR": {
+            "name": "Scrum / SAFe",
+            "status": "published"
+          },
+          "en": {
+            "name": "",
+            "status": "draft"
+          }
+        }
+      }
     ],
     "certifications": [
       {
-        "id": "certification-information-architecture",
+        "id": "certification-outsystems-associate-tw",
         "order": 1,
         "credentialUrl": null,
         "translations": {
-          "pt-BR": { "title": "Arquitetura da informação e projeto de sistemas", "organization": "", "summary": "", "highlights": [], "status": "draft" },
-          "en": { "title": "", "organization": "", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Associate Traditional Web Developer (OutSystems 11)",
+            "organization": "OutSystems",
+            "summary": "2023",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "OutSystems",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "certification-scrum-alliance-csm",
+        "order": 2,
+        "credentialUrl": null,
+        "translations": {
+          "pt-BR": {
+            "title": "Certified ScrumMaster (CSM)",
+            "organization": "Scrum Alliance",
+            "summary": "2024",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "Scrum Alliance",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       },
       {
         "id": "certification-java-spring-boot",
-        "order": 2,
+        "order": 3,
         "credentialUrl": null,
         "translations": {
-          "pt-BR": { "title": "Formação Java e Spring Boot", "organization": "", "summary": "", "highlights": [], "status": "draft" },
-          "en": { "title": "", "organization": "", "summary": "", "highlights": [], "status": "draft" }
+          "pt-BR": {
+            "title": "Formação Java e Spring Boot",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "certification-javascript-backend",
+        "order": 4,
+        "credentialUrl": null,
+        "translations": {
+          "pt-BR": {
+            "title": "Formação JavaScript para back-end",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "certification-ia-produtividade",
+        "order": 5,
+        "credentialUrl": null,
+        "translations": {
+          "pt-BR": {
+            "title": "Inteligência Artificial: produtividade e carreira",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "certification-cybersecurity-awareness",
+        "order": 6,
+        "credentialUrl": null,
+        "translations": {
+          "pt-BR": {
+            "title": "Cybersecurity Awareness (CAPC)",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "published"
+          },
+          "en": {
+            "title": "",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
+        }
+      },
+      {
+        "id": "certification-information-architecture",
+        "order": 7,
+        "credentialUrl": null,
+        "translations": {
+          "pt-BR": {
+            "title": "Arquitetura da informação e projeto de sistemas",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          },
+          "en": {
+            "title": "",
+            "organization": "",
+            "summary": "",
+            "highlights": [],
+            "status": "draft"
+          }
         }
       }
     ]
@@ -151,8 +808,17 @@
       "slug": "portal-profissional",
       "featured": true,
       "cover": null,
-      "technologies": ["Astro", "TypeScript", "GitHub Pages"],
-      "links": [{ "label": "GitHub", "url": "https://github.com/BrunoMNoronha/BrunoMNoronha.github.io" }],
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "GitHub Pages"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BrunoMNoronha/BrunoMNoronha.github.io"
+        }
+      ],
       "translations": {
         "pt-BR": {
           "title": "Portal profissional bilíngue",
@@ -187,8 +853,22 @@
       "cover": null,
       "tags": [],
       "translations": {
-        "pt-BR": { "title": "Primeiro artigo", "summary": "Conteúdo em preparação.", "coverAlt": "", "body": [], "status": "draft", "publishedAt": null },
-        "en": { "title": "First article", "summary": "Content in preparation.", "coverAlt": "", "body": [], "status": "draft", "publishedAt": null }
+        "pt-BR": {
+          "title": "Primeiro artigo",
+          "summary": "Conteúdo em preparação.",
+          "coverAlt": "",
+          "body": [],
+          "status": "draft",
+          "publishedAt": null
+        },
+        "en": {
+          "title": "First article",
+          "summary": "Content in preparation.",
+          "coverAlt": "",
+          "body": [],
+          "status": "draft",
+          "publishedAt": null
+        }
       }
     }
   ],
@@ -200,8 +880,22 @@
       "cover": null,
       "tags": [],
       "translations": {
-        "pt-BR": { "title": "Primeiro post", "summary": "Conteúdo em preparação.", "coverAlt": "", "body": [], "status": "draft", "publishedAt": null },
-        "en": { "title": "First post", "summary": "Content in preparation.", "coverAlt": "", "body": [], "status": "draft", "publishedAt": null }
+        "pt-BR": {
+          "title": "Primeiro post",
+          "summary": "Conteúdo em preparação.",
+          "coverAlt": "",
+          "body": [],
+          "status": "draft",
+          "publishedAt": null
+        },
+        "en": {
+          "title": "First post",
+          "summary": "Content in preparation.",
+          "coverAlt": "",
+          "body": [],
+          "status": "draft",
+          "publishedAt": null
+        }
       }
     }
   ]

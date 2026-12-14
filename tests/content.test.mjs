@@ -25,17 +25,15 @@ test('publicações válidas aparecem no idioma correspondente', () => {
   assert.equal(isPublished(data.projects[0], 'en', new Date('2026-09-02T23:59:59Z')), true);
 });
 
-test('currículo legado foi migrado sem tornar dados não confirmados públicos', () => {
-  assert.equal(data.resume.experiences.length, 7);
-  assert.equal(data.resume.education.length, 1);
-  assert.equal(data.resume.skills.length, 12);
-  assert.equal(data.resume.certifications.length, 2);
+test('currículo publica só a versão em português confirmada pelo proprietário', () => {
   for (const type of ['experiences', 'education', 'skills', 'certifications']) {
-    for (const item of data.resume[type]) {
-      assert.equal(isResumePublished(item, 'pt-BR'), false);
-      assert.equal(isResumePublished(item, 'en'), false);
-    }
+    for (const item of data.resume[type]) assert.equal(isResumePublished(item, 'en'), false);
   }
+  const publishedPt = Object.fromEntries(['experiences', 'education', 'skills', 'certifications'].map((type) => [type, data.resume[type].filter((item) => isResumePublished(item, 'pt-BR')).map((item) => item.id)]));
+  assert.deepEqual(publishedPt.experiences, ['experience-tcs-2024', 'experience-certsys-2024', 'experience-phl-ti-2021', 'experience-up-solution-2020', 'experience-lightbase-2014', 'experience-capgemini-2010', 'experience-unb-2008']);
+  assert.deepEqual(publishedPt.education, ['education-estacio-pos-2024', 'education-estacio-2022']);
+  assert.deepEqual(publishedPt.skills, Array.from({ length: 13 }, (_, index) => `skill-core-${index + 1}`));
+  assert.deepEqual(publishedPt.certifications, ['certification-outsystems-associate-tw', 'certification-scrum-alliance-csm', 'certification-java-spring-boot', 'certification-javascript-backend', 'certification-ia-produtividade', 'certification-cybersecurity-awareness']);
 });
 
 test('validação rejeita currículo incompleto que tente ser publicado', () => {
